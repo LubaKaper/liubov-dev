@@ -50,7 +50,7 @@
 
   <div class="case-body">
     <nav class="toc" aria-label="On this page">
-      <a href="#problem">Problem</a><a href="#how">How it works</a><a href="#score">The gap score</a><a href="#ai">Where the AI is</a><a href="#safety">Safety</a><a href="#status">Status</a><a href="#next">What’s next</a>
+      <a href="#problem">Problem</a><a href="#how">How it works</a><a href="#score">The gap score</a><a href="#ai">Where the AI is</a><a href="#safety">Safety</a><a href="#status">Status</a><a href="#next">Public demo</a>
     </nav>
     <article class="prose">
       <h2 id="problem">The problem</h2>
@@ -91,16 +91,16 @@
       <p>Only in the email. Scoring is plain Python you can check by hand, because a sales team needs to trust why a hospital is on the list. The email has three possible angles: the promise versus the data, the clinical cost of missed follow-up, and the money (49 states now reimburse 12 months of postpartum Medicaid). The score decides which angle leads, and the model writes around it.</p>
 
       <h2 id="safety">Safety before sending</h2>
-      <p>Right now a person approves every email while I tune it. The next phase moves toward automatic sending, so I built the guardrails first: audit logging for every decision, SHA-256 hashing of records, and a dedupe gate so no hospital gets the same email twice. 196 tests cover the pipeline.</p>
+      <p>In send mode, a person must approve each email. The pipeline logs decisions, hashes the email body, and checks for duplicate sends. 196 tests cover the pipeline.</p>
 
       <h2 id="status">Current status</h2>
       <div class="outcome-grid">
         <div class="outcome-card"><span class="claim">Verified</span><strong>196 automated tests</strong><p>The scoring, audit trail, deduplication and human-approval path are covered today.</p></div>
-        <div class="outcome-card projected"><span class="claim">Next evidence</span><strong>2–3 pilot users</strong><p>Pilot conversion and outreach performance have not been measured yet.</p></div>
+        <div class="outcome-card projected"><span class="claim">Not yet measured</span><strong>Pilot results</strong><p>Pilot conversion and outreach performance have not been measured yet.</p></div>
       </div>
 
-      <h2 id="next">What’s next</h2>
-      <p>Two or three pilot users, then a paid pilot. Fourth works for any maternal health software company: they plug in their product and proof points, and the pipeline does the rest. The real asset is the verified, tagged hospital data underneath.</p>
+      <h2 id="next">Public demo</h2>
+      <p>The public demo is read-only. It shows scored hospitals and draft emails, but doesn’t send them.</p>
     </article>
   </div>
 
